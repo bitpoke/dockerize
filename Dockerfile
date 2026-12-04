@@ -1,6 +1,6 @@
 # renovate: datasource=golang-version depName=go versioning=semver-coerced
 ARG GO_VERSION=1.27.4
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 
 FROM golang:${GO_VERSION}-alpine${ALPINE_VERSION} AS binary
 ENV GO111MODULE=on
